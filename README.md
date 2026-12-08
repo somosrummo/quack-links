@@ -11,3 +11,4 @@
 Netlify ou Cloudflare Pages, sem build, publicando a raiz do repositório.
 
 - Fontes do cliente em `links/fonts/` (Awakenning e Montserrat Bold).
+- Deploy automático pela Cloudflare (Workers) a cada push na main.
